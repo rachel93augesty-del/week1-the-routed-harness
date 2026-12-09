@@ -1,0 +1,44 @@
+{
+  "policyVersion": "0.1.0",
+  "description": "Copperline model-routing policy",
+  "routingEnabled": true,
+  "decisionEngine": "rules",
+  "models": {
+    "low": {
+      "provider": "google",
+      "modelId": "gemini-3.5-flash-lite",
+      "enabled": true
+    },
+    "high": {
+      "provider": "anthropic",
+      "modelId": "claude-sonnet-4-6",
+      "enabled": false
+    }
+  },
+  "limits": {
+    "maxCostUsdPerTask": 1.0,
+    "targetLatencyMs": 10000
+  },
+  "sensitivePaths": [
+    "payments/",
+    "auth/"
+  ],
+  "minimumTierForSensitiveWork": "high",
+  "escalation": {
+    "failedCommandsThreshold": 2,
+    "failedTestsThreshold": 1,
+    "noProgressTurnsThreshold": 3
+  },
+  "deescalation": {
+    "successfulTurnsThreshold": 3
+  },
+  "switching": {
+    "avoidWarmCacheSwitch": true,
+    "minimumEstimatedSavingsUsd": 0.01,
+    "minimumConfidence": 0.7
+  },
+  "fallback": {
+    "provider": "google",
+    "modelId": "gemini-3.5-flash-lite"
+  }
+}
