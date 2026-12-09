@@ -1,0 +1,21 @@
+task_id,repository,created_at,window,eligible
+spulec__freezegun-582,spulec/freezegun,2025-08-09 10:20:40+00:00,2025_08,True
+copier-org__copier-2646,copier-org/copier,2026-04-30 11:21:38,2026_04,True
+tobymao__sqlglot-4696,tobymao/sqlglot,2025-02-03 16:28:00,2025_02,True
+pypa__twine-1309,pypa/twine,2026-04-17 17:23:13,2026_04,True
+psf__black-4676,psf/black,2025-06-01 00:52:41,2025_06,True
+omni-us__jsonargparse-707,omni-us/jsonargparse,2025-04-16 05:25:35,2025_04,True
+koxudaxi__datamodel-code-generator-3071,koxudaxi/datamodel-code-generator,2026-04-04 07:33:36,2026_04,True
+sdv-dev__SDMetrics-723,sdv-dev/SDMetrics,2025-02-12 15:57:38,2025_02,True
+VRSEN__agency-swarm-468,VRSEN/agency-swarm,2025-12-01 11:27:15,2025_12,True
+facelessuser__pymdown-extensions-2576,facelessuser/pymdown-extensions,2025-01-20 23:58:35,2025_01,True
+Colin-b__httpx_auth-105,Colin-b/httpx_auth,2025-01-07 10:36:02,2025_01,True
+collective__icalendar-880,collective/icalendar,2025-07-16 20:25:59+00:00,2025_07,True
+dpkp__kafka-python-2548,dpkp/kafka-python,2025-03-16 16:28:51,2025_03,True
+statsmodels__statsmodels-9468,statsmodels/statsmodels,2025-01-05 21:27:18,2025_01,True
+vprusso__toqito-1538,vprusso/toqito,2026-04-22 15:23:30,2026_04,True
+marshmallow-code__marshmallow-sqlalchemy-645,marshmallow-code/marshmallow-sqlalchemy,2025-01-11 19:13:03,2025_01,True
+jsonpickle__jsonpickle-587,jsonpickle/jsonpickle,2026-01-11 19:48:21,2026_01,True
+gitpython-developers__GitPython-2075,gitpython-developers/GitPython,2025-10-07 19:21:31,2025_10,True
+getsentry__sentry-python-4231,getsentry/sentry-python,2025-04-02 10:52:44,2025_04,True
+tox-dev__tox-3846,tox-dev/tox,2026-03-03 15:34:23,2026_03,True
